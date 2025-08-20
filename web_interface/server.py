@@ -60,10 +60,22 @@ class SpecGenHTTPRequestHandler(SimpleHTTPRequestHandler):
             # Extract filename from path like /api/download/filename.docx
             filename = path.split('/')[-1]
             
+            logger.info(f"Download request for: {filename}")
+            
             # Security: only allow downloads from our documents directory
             file_path = Path('/tmp/specgen_documents') / filename
             
+            logger.info(f"Looking for file at: {file_path}")
+            
+            # List all files in the directory for debugging
+            docs_dir = Path('/tmp/specgen_documents')
+            if docs_dir.exists():
+                logger.info(f"Files in {docs_dir}: {list(docs_dir.glob('*.docx'))}")
+            else:
+                logger.error(f"Documents directory does not exist: {docs_dir}")
+            
             if not file_path.exists() or not file_path.is_file():
+                logger.error(f"File not found: {file_path}")
                 self.send_response(404)
                 self.end_headers()
                 self.wfile.write(b'File not found')

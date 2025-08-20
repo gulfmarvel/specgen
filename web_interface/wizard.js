@@ -43,45 +43,15 @@ class SpecGenWizard {
         this.init();
     }
 
-    async init() {
-        // Try to get token from localStorage, if not available, get a fresh one
+    init() {
         if (!this.token) {
-            await this.getToken();
+            window.location.href = '/';
+            return;
         }
 
         this.bindEvents();
         this.loadPanels();
         this.updateStepDisplay();
-    }
-
-    async getToken() {
-        try {
-            const response = await fetch(`${this.apiBase}/auth/login`, {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify({
-                    email: 'admin@example.com',
-                    password: 'password123'
-                })
-            });
-
-            if (!response.ok) {
-                throw new Error('Authentication failed');
-            }
-
-            const data = await response.json();
-            if (data.data?.access_token) {
-                this.token = data.data.access_token;
-                localStorage.setItem('specgen_token', this.token);
-            } else {
-                throw new Error('No access token received');
-            }
-        } catch (error) {
-            console.error('Auto-login failed:', error);
-            window.location.href = '/';
-        }
     }
 
     bindEvents() {
@@ -212,15 +182,8 @@ class SpecGenWizard {
                 }
             });
 
-            if (response.status === 403 || response.status === 401) {
-                // Token might be expired, get a fresh one and retry
-                console.log('Token appears to be expired, getting fresh token...');
-                await this.getToken();
-                return this.loadPanels(); // Retry with new token
-            }
-
             if (!response.ok) {
-                throw new Error(`HTTP ${response.status}: Failed to load panels`);
+                throw new Error('Failed to load panels');
             }
 
             const data = await response.json();
