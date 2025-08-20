@@ -1,0 +1,1812 @@
+{
+  "workflow_analysis": null,
+  "question_system": {
+    "question_groups": {
+      "TrueAlarm Devices": [
+        {
+          "panel": "4100ESSuppressionDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4100ESSuppressionDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4007ESAddrDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4007ESAddrDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4010ESAddrNetworkDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4010ESAddrNetworkDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4010ESAddrDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4010ESAddrDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4100ESNetworkDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4100ESNetworkDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4100ESNetworkVoiceDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4100ESNetworkVoiceDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4007ESHybridSuppressionDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4007ESHybridSuppressionDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4007ESAddrNetworkDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4007ESAddrNetworkDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4007ESHybridNetworkDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4007ESHybridNetworkDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4010ESHybridSuppressionDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4010ESHybridSuppressionDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4100ESBasicDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4100ESBasicDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4007ESHybridDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4007ESHybridDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4010ESHybridDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4010ESHybridDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4007ESAddrSuppressionDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4007ESAddrSuppressionDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4010ESAddrSuppressionDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4010ESAddrSuppressionDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4100ESVoiceDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4100ESVoiceDiv16",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "qid": "Q3"
+        },
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "qid": "Q4"
+        }
+      ],
+      "TrueAlert Addressable Notification Appliances": [
+        {
+          "panel": "4100ESSuppressionDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4100ESSuppressionDiv16",
+          "qid": "Q6"
+        },
+        {
+          "panel": "4007ESAddrDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4007ESAddrDiv16",
+          "qid": "Q6"
+        },
+        {
+          "panel": "4010ESAddrNetworkDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4010ESAddrNetworkDiv16",
+          "qid": "Q6"
+        },
+        {
+          "panel": "4010ESAddrDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4010ESAddrDiv16",
+          "qid": "Q6"
+        },
+        {
+          "panel": "4100ESNetworkDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4100ESNetworkDiv16",
+          "qid": "Q6"
+        },
+        {
+          "panel": "4100ESNetworkVoiceDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4100ESNetworkVoiceDiv16",
+          "qid": "Q6"
+        },
+        {
+          "panel": "4007ESAddrNetworkDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4007ESAddrNetworkDiv16",
+          "qid": "Q6"
+        },
+        {
+          "panel": "4100ESBasicDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4100ESBasicDiv16",
+          "qid": "Q6"
+        },
+        {
+          "panel": "4007ESAddrSuppressionDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4007ESAddrSuppressionDiv16",
+          "qid": "Q6"
+        },
+        {
+          "panel": "4010ESAddrSuppressionDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4010ESAddrSuppressionDiv16",
+          "qid": "Q6"
+        },
+        {
+          "panel": "4100ESVoiceDiv16",
+          "qid": "Q5"
+        },
+        {
+          "panel": "4100ESVoiceDiv16",
+          "qid": "Q6"
+        }
+      ],
+      "TrueAlert Non-Addressable Notification Appliances": [
+        {
+          "panel": "4100ESSuppressionDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4100ESSuppressionDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4007ESAddrDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4007ESAddrDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4010ESAddrNetworkDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4010ESAddrNetworkDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4010ESAddrDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4010ESAddrDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4100ESNetworkDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4100ESNetworkDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4100ESNetworkVoiceDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4100ESNetworkVoiceDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4007ESHybridSuppressionDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4007ESHybridSuppressionDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4007ESAddrNetworkDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4007ESAddrNetworkDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4007ESHybridNetworkDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4007ESHybridNetworkDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4010ESHybridSuppressionDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4010ESHybridSuppressionDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4100ESBasicDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4100ESBasicDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4007ESHybridDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4007ESHybridDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4010ESHybridDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4010ESHybridDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4007ESAddrSuppressionDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4007ESAddrSuppressionDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4010ESAddrSuppressionDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4010ESAddrSuppressionDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4100ESVoiceDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4100ESVoiceDiv16",
+          "qid": "Q9"
+        },
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "qid": "Q8"
+        },
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "qid": "Q9"
+        }
+      ],
+      "Proposal Evaluation Criteria": [
+        {
+          "panel": "4100ESSuppressionDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4007ESAddrDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4010ESAddrNetworkDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4010ESAddrDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4100ESNetworkDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4006",
+          "qid": "Q11"
+        },
+        {
+          "panel": "4100ESNetworkVoiceDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4007ESHybridSuppressionDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4007ESAddrNetworkDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4007ESHybridNetworkDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4010ESHybridSuppressionDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4100ESBasicDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4007ESHybridDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4010ESHybridDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4007ESAddrSuppressionDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4010ESAddrSuppressionDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4100ESVoiceDiv16",
+          "qid": "Q7"
+        },
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "qid": "Q7"
+        }
+      ],
+      "Network Annunciators": [
+        {
+          "panel": "4010ESAddrNetworkDiv16",
+          "qid": "Q1"
+        },
+        {
+          "panel": "4010ESAddrNetworkDiv16",
+          "qid": "Q2"
+        },
+        {
+          "panel": "4100ESNetworkDiv16",
+          "qid": "Q1"
+        },
+        {
+          "panel": "4100ESNetworkDiv16",
+          "qid": "Q2"
+        },
+        {
+          "panel": "4100ESNetworkVoiceDiv16",
+          "qid": "Q1"
+        },
+        {
+          "panel": "4100ESNetworkVoiceDiv16",
+          "qid": "Q2"
+        },
+        {
+          "panel": "4007ESAddrNetworkDiv16",
+          "qid": "Q1"
+        },
+        {
+          "panel": "4007ESAddrNetworkDiv16",
+          "qid": "Q2"
+        },
+        {
+          "panel": "4007ESHybridNetworkDiv16",
+          "qid": "Q1"
+        },
+        {
+          "panel": "4007ESHybridNetworkDiv16",
+          "qid": "Q2"
+        },
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "qid": "Q1"
+        },
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "qid": "Q2"
+        }
+      ],
+      "TrueAlarm Non-Addressable Detectors": [
+        {
+          "panel": "4006",
+          "qid": "Q1"
+        },
+        {
+          "panel": "4004R",
+          "qid": "Q1"
+        }
+      ],
+      "TrueAlert Non-Addressable Notification Devices": [
+        {
+          "panel": "4006",
+          "qid": "Q2"
+        },
+        {
+          "panel": "4006",
+          "qid": "Q4"
+        },
+        {
+          "panel": "4004R",
+          "qid": "Q2"
+        },
+        {
+          "panel": "4004R",
+          "qid": "Q5"
+        }
+      ],
+      "Voice Evacuation Communication System": [
+        {
+          "panel": "4006",
+          "qid": "Q3"
+        }
+      ]
+    },
+    "panel_questions": {
+      "4100ESSuppressionDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4007ESAddrDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4010ESAddrNetworkDiv16": [
+        {
+          "group": "Network Annunciators",
+          "qid": "Q1"
+        },
+        {
+          "group": "Network Annunciators",
+          "qid": "Q2"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4010ESAddrDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4100ESNetworkDiv16": [
+        {
+          "group": "Network Annunciators",
+          "qid": "Q1"
+        },
+        {
+          "group": "Network Annunciators",
+          "qid": "Q2"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4006": [
+        {
+          "group": "TrueAlarm Non-Addressable Detectors",
+          "qid": "Q1"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Devices",
+          "qid": "Q2"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "Voice Evacuation Communication System",
+          "qid": "Q3"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q11"
+        }
+      ],
+      "4100ESNetworkVoiceDiv16": [
+        {
+          "group": "Network Annunciators",
+          "qid": "Q1"
+        },
+        {
+          "group": "Network Annunciators",
+          "qid": "Q2"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4007ESHybridSuppressionDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4007ESAddrNetworkDiv16": [
+        {
+          "group": "Network Annunciators",
+          "qid": "Q1"
+        },
+        {
+          "group": "Network Annunciators",
+          "qid": "Q2"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4007ESHybridNetworkDiv16": [
+        {
+          "group": "Network Annunciators",
+          "qid": "Q1"
+        },
+        {
+          "group": "Network Annunciators",
+          "qid": "Q2"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4010ESHybridSuppressionDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4100ESBasicDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4007ESHybridDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4010ESHybridDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4004R": [
+        {
+          "group": "TrueAlarm Non-Addressable Detectors",
+          "qid": "Q1"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Devices",
+          "qid": "Q2"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Devices",
+          "qid": "Q5"
+        }
+      ],
+      "4007ESAddrSuppressionDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4010ESAddrSuppressionDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4100ESVoiceDiv16": [
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q5"
+        },
+        {
+          "group": "TrueAlert Addressable Notification Appliances",
+          "qid": "Q6"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ],
+      "4010ESHybridNetworkDiv16": [
+        {
+          "group": "Network Annunciators",
+          "qid": "Q1"
+        },
+        {
+          "group": "Network Annunciators",
+          "qid": "Q2"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q3"
+        },
+        {
+          "group": "TrueAlarm Devices",
+          "qid": "Q4"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q8"
+        },
+        {
+          "group": "TrueAlert Non-Addressable Notification Appliances",
+          "qid": "Q9"
+        },
+        {
+          "group": "Proposal Evaluation Criteria",
+          "qid": "Q7"
+        }
+      ]
+    },
+    "question_patterns": {
+      "TrueAlarm Devices": {
+        "panels_with_group": 17,
+        "question_ids": [
+          "Q3",
+          "Q4"
+        ],
+        "frequency": 34
+      },
+      "TrueAlert Addressable Notification Appliances": {
+        "panels_with_group": 11,
+        "question_ids": [
+          "Q5",
+          "Q6"
+        ],
+        "frequency": 22
+      },
+      "TrueAlert Non-Addressable Notification Appliances": {
+        "panels_with_group": 17,
+        "question_ids": [
+          "Q8",
+          "Q9"
+        ],
+        "frequency": 34
+      },
+      "Proposal Evaluation Criteria": {
+        "panels_with_group": 18,
+        "question_ids": [
+          "Q7",
+          "Q11"
+        ],
+        "frequency": 18
+      },
+      "Network Annunciators": {
+        "panels_with_group": 6,
+        "question_ids": [
+          "Q2",
+          "Q1"
+        ],
+        "frequency": 12
+      },
+      "TrueAlarm Non-Addressable Detectors": {
+        "panels_with_group": 2,
+        "question_ids": [
+          "Q1"
+        ],
+        "frequency": 2
+      },
+      "TrueAlert Non-Addressable Notification Devices": {
+        "panels_with_group": 2,
+        "question_ids": [
+          "Q2",
+          "Q5",
+          "Q4"
+        ],
+        "frequency": 4
+      },
+      "Voice Evacuation Communication System": {
+        "panels_with_group": 1,
+        "question_ids": [
+          "Q3"
+        ],
+        "frequency": 1
+      }
+    },
+    "selection_logic": {}
+  },
+  "bracketed_selections": {
+    "selection_patterns": [
+      {
+        "paragraph_id": "P3",
+        "options": [
+          "and Division 1 Specification Sections,",
+          "none"
+        ],
+        "type": "year_selection",
+        "context": "Drawings and general provisions of the Contract, including General and Supplementary Conditions [and..."
+      },
+      {
+        "paragraph_id": "P19",
+        "options": [
+          "IBC",
+          "NFPA 5000",
+          "OTHER"
+        ],
+        "type": "code_standard",
+        "context": "Requirements of the following Model Building Code: [IBC][NFPA 5000][OTHER], [2000][2003][2006][2009]..."
+      },
+      {
+        "paragraph_id": "P19",
+        "options": [
+          "2000",
+          "2003",
+          "2006",
+          "2009",
+          "2012",
+          "2015",
+          "OTHER"
+        ],
+        "type": "year_selection",
+        "context": "Requirements of the following Model Building Code: [IBC][NFPA 5000][OTHER], [2000][2003][2006][2009]..."
+      },
+      {
+        "paragraph_id": "P20",
+        "options": [
+          "IFC",
+          "NFPA 1",
+          "OTHER"
+        ],
+        "type": "code_standard",
+        "context": "Requirements of the following Model Fire Code: [IFC][NFPA 1][OTHER], [2000][2003][2006][2009][2012][..."
+      },
+      {
+        "paragraph_id": "P20",
+        "options": [
+          "2000",
+          "2003",
+          "2006",
+          "2009",
+          "2012",
+          "2015",
+          "OTHER"
+        ],
+        "type": "year_selection",
+        "context": "Requirements of the following Model Fire Code: [IFC][NFPA 1][OTHER], [2000][2003][2006][2009][2012][..."
+      },
+      {
+        "paragraph_id": "P21",
+        "options": [
+          "IMC",
+          "OTHER"
+        ],
+        "type": "year_selection",
+        "context": "Requirements of the following Model Mechanical Code: [IMC][OTHER], [2000][2003][2006][2009][2012][20..."
+      },
+      {
+        "paragraph_id": "P21",
+        "options": [
+          "2000",
+          "2003",
+          "2006",
+          "2009",
+          "2012",
+          "2015",
+          "OTHER"
+        ],
+        "type": "year_selection",
+        "context": "Requirements of the following Model Mechanical Code: [IMC][OTHER], [2000][2003][2006][2009][2012][20..."
+      },
+      {
+        "paragraph_id": "P22",
+        "options": [
+          "1999",
+          "2002",
+          "2007",
+          "2010",
+          "2013",
+          "2016"
+        ],
+        "type": "year_selection",
+        "context": "NFPA 72, National Fire Alarm Code, [1999][2002][2007][2010][2013][2016] Edition..."
+      },
+      {
+        "paragraph_id": "P23",
+        "options": [
+          "1999",
+          "2002",
+          "2005",
+          "2008",
+          "2011",
+          "2014"
+        ],
+        "type": "year_selection",
+        "context": "NFPA 70, National Electrical Code, [1999][2002][2005][2008][2011][2014] Edition..."
+      },
+      {
+        "paragraph_id": "P24",
+        "options": [
+          "1997",
+          "2000",
+          "2003",
+          "2006",
+          "2009",
+          "2012",
+          "2015"
+        ],
+        "type": "year_selection",
+        "context": "NFPA 101, Life Safety Code, [1997][2000][2003][2006][2009][2012][2015] Edition..."
+      },
+      {
+        "paragraph_id": "P25",
+        "options": [
+          "1999",
+          "2002",
+          "2009",
+          "2012",
+          "2015"
+        ],
+        "type": "year_selection",
+        "context": "NFPA 90A, Standard for the Installation of Air Conditioning and Ventilating Systems, [1999][2002][20..."
+      },
+      {
+        "paragraph_id": "P26",
+        "options": [
+          "2000",
+          "2004",
+          "2007",
+          "2010",
+          "2013"
+        ],
+        "type": "year_selection",
+        "context": "ANSI/ASME A17.1 / CSA B44, Safety Code for Elevators and Escalators, [2000][2004][2007][2010][2013] ..."
+      },
+      {
+        "paragraph_id": "P27",
+        "options": [
+          "2003",
+          "2009",
+          "2012",
+          "2015"
+        ],
+        "type": "year_selection",
+        "context": "ICC/ANSI A117.1 Accessible and Useable Buildings and Facilities, [2003][2009][2012][2015] Edition..."
+      },
+      {
+        "paragraph_id": "P35",
+        "options": [
+          "elevators,",
+          "smoke control equipment,",
+          "door hold-open devices,",
+          "fire suppression systems,",
+          "emergency power systems,"
+        ],
+        "type": "year_selection",
+        "context": "Control and monitoring of [elevators,] [smoke control equipment,] [door hold-open devices,] [fire su..."
+      },
+      {
+        "paragraph_id": "P46",
+        "options": [
+          "This section to be completed by Engineer. Detailed description of system goals, operational requirements including unique sequence of operations, working hours, and other PROJECT SPECIFIC items should be included that are not clearly addressed in other sections of this document.",
+          "none"
+        ],
+        "type": "year_selection",
+        "context": "[This section to be completed by Engineer. Detailed description of system goals, operational require..."
+      },
+      {
+        "paragraph_id": "P48",
+        "options": [
+          "addressable,",
+          "conventional,"
+        ],
+        "type": "year_selection",
+        "context": "General: Provide a complete, non-coded [addressable,] [conventional,] microprocessor-based fire alar..."
+      },
+      {
+        "paragraph_id": "P51",
+        "options": [
+          "90",
+          "60",
+          "48",
+          "24",
+          "4"
+        ],
+        "type": "option_list",
+        "context": "The system shall be provided with sufficient battery capacity to operate the entire system upon loss..."
+      },
+      {
+        "paragraph_id": "P51",
+        "options": [
+          "15",
+          "10",
+          "5"
+        ],
+        "type": "option_list",
+        "context": "The system shall be provided with sufficient battery capacity to operate the entire system upon loss..."
+      },
+      {
+        "paragraph_id": "P73",
+        "options": [
+          "Class A, Style A",
+          "Class B, Style D"
+        ],
+        "type": "year_selection",
+        "context": "System connections for initiating device circuits shall be [Class A, Style A][Class B, Style D], sig..."
+      },
+      {
+        "paragraph_id": "P73",
+        "options": [
+          "Class A, Style 6",
+          "Class B, Style 4"
+        ],
+        "type": "year_selection",
+        "context": "System connections for initiating device circuits shall be [Class A, Style A][Class B, Style D], sig..."
+      },
+      {
+        "paragraph_id": "P73",
+        "options": [
+          "Class A, Style Z",
+          "Class B, Style Y"
+        ],
+        "type": "year_selection",
+        "context": "System connections for initiating device circuits shall be [Class A, Style A][Class B, Style D], sig..."
+      },
+      {
+        "paragraph_id": "P77",
+        "options": [
+          "have the capability",
+          "provide the necessary hardware"
+        ],
+        "type": "year_selection",
+        "context": "Fire Alarm Control Unit (FACU) shall [have the capability] [provide the necessary hardware] to provi..."
+      }
+    ],
+    "common_selections": {
+      "and Division 1 Specification Sections,": 1,
+      "none": 2,
+      "IBC": 1,
+      "NFPA 5000": 1,
+      "OTHER": 6,
+      "2000": 5,
+      "2003": 5,
+      "2006": 4,
+      "2009": 6,
+      "2012": 6,
+      "2015": 6,
+      "IFC": 1,
+      "NFPA 1": 1,
+      "IMC": 1,
+      "1999": 3,
+      "2002": 3,
+      "2007": 2,
+      "2010": 2,
+      "2013": 2,
+      "2016": 1,
+      "2005": 1,
+      "2008": 1,
+      "2011": 1,
+      "2014": 1,
+      "1997": 1,
+      "2004": 1,
+      "elevators,": 1,
+      "smoke control equipment,": 1,
+      "door hold-open devices,": 1,
+      "fire suppression systems,": 1,
+      "emergency power systems,": 1,
+      "This section to be completed by Engineer. Detailed description of system goals, operational requirements including unique sequence of operations, working hours, and other PROJECT SPECIFIC items should be included that are not clearly addressed in other sections of this document.": 1,
+      "addressable,": 1,
+      "conventional,": 1,
+      "90": 1,
+      "60": 1,
+      "48": 1,
+      "24": 1,
+      "4": 1,
+      "15": 1,
+      "10": 1,
+      "5": 1,
+      "Class A, Style A": 1,
+      "Class B, Style D": 1,
+      "Class A, Style 6": 1,
+      "Class B, Style 4": 1,
+      "Class A, Style Z": 1,
+      "Class B, Style Y": 1,
+      "have the capability": 1,
+      "provide the necessary hardware": 1
+    },
+    "selection_types": {},
+    "paragraph_examples": []
+  },
+  "paragraph_filtering": {
+    "selection_flags": {},
+    "conditional_paragraphs": [
+      {
+        "id": "P3",
+        "text": "Drawings and general provisions of the Contract, including General and Supplementary Conditions [and...",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P11",
+        "text": "The work covered by this section is to be coordinated with related work as specified elsewhere in th...",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P20",
+        "text": "Requirements of the following Model Fire Code: [IFC][NFPA 1][OTHER], [2000][2003][2006][2009][2012][...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P24",
+        "text": "NFPA 101, Life Safety Code, [1997][2000][2003][2006][2009][2012][2015] Edition...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P31",
+        "text": "This Section covers fire alarm systems, including initiating devices, notification appliances, contr...",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P32",
+        "text": "Work covered by this section includes the furnishing of labor, equipment, and materials for installa...",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P34",
+        "text": "Fire alarm system detection and notification operations....",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P35",
+        "text": "Control and monitoring of [elevators,] [smoke control equipment,] [door hold-open devices,] [fire su...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P1447",
+        "text": "IFC: International Fire Code...",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P1450",
+        "text": "NAC: Notification Appliance Circuit...",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P44",
+        "text": "NICET:  National Institute for Certification in Engineering Technologies....",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P46",
+        "text": "[This section to be completed by Engineer. Detailed description of system goals, operational require...",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P48",
+        "text": "General: Provide a complete, non-coded [addressable,] [conventional,] microprocessor-based fire alar...",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P54",
+        "text": "The system batteries shall be supervised so that a low battery or a depleted battery condition, or d...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P55",
+        "text": "The system shall support NAC Lockout feature to prevent subsequent activation of Notification Applia...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P57",
+        "text": "Loss of primary power shall sound a trouble signal at the FACU. FACU shall indicate when the system ...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P61",
+        "text": "Panels shall be capable of full system operation during new site specific configuration download, ma...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P62",
+        "text": "Remote panel site-specific software and executive firmware downloads shall be capable of being perfo...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P63",
+        "text": "Panels shall automatically store all program changes to the panel\u2019s non-volatile memory each time a ...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P65",
+        "text": "Panels shall provide electronic file storage with a means to retrieve a record copy of the site-spec...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P67",
+        "text": "The media used to store the record copy of site-specific software and other related system documenta...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P70",
+        "text": "Recording of Events: The system shall be capable of recording all alarm, supervisory, and trouble ev...",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P73",
+        "text": "System connections for initiating device circuits shall be [Class A, Style A][Class B, Style D], sig...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P75",
+        "text": "Constant Supervision Audio: When provided, audio notification appliance circuits shall be supervised...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P76",
+        "text": "Supplemental Notification and Remote User Access (Fire Panel Internet Interface)...",
+        "level": "3",
+        "selected": "1"
+      },
+      {
+        "id": "P77",
+        "text": "Fire Alarm Control Unit (FACU) shall [have the capability] [provide the necessary hardware] to provi...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P79",
+        "text": "The means of providing supplemental email and SMS text messaging notification shall be agency listed...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P80",
+        "text": "The fire panel internet interface shall be capable of sending automated notification of discrete sys...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P81",
+        "text": "Each user account and distribution list shall be capable of being configurable for the specific type...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P88",
+        "text": "Each user account and distribution list shall be capable of being configurable for the specific cont...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P101",
+        "text": "Addressable Notification Appliance Candela Report,...",
+        "level": "5",
+        "selected": "1"
+      },
+      {
+        "id": "P102",
+        "text": "Addressable Notification Appliance Status Report...",
+        "level": "5",
+        "selected": "1"
+      },
+      {
+        "id": "P110",
+        "text": "The means to provide email notification shall be compatible with SMTP mail servers, ISP email servic...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P112",
+        "text": "An email log shall be accessible to authorized users. The email log shall display the 25 most recent...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P113",
+        "text": "The fire panel internet interface for supplemental notification and remote user access shall support...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P120",
+        "text": "Email notification to Administrators of unsuccessful log-in attempts,...",
+        "level": "5",
+        "selected": "1"
+      },
+      {
+        "id": "P143",
+        "text": "Fire Alarm Control Unit (FACU) shall [have the capability] [provide the necessary hardware] to provi...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P145",
+        "text": "The Ethernet access feature shall be agency listed for specific interfaces and for the purpose descr...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P148",
+        "text": "The remote service network shall work on the customers Ethernet infrastructure and be Fire-Wall frie...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P151",
+        "text": "The remote service system shall support a secure connection with strong encryption, 128 bit or bette...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P155",
+        "text": "The Remote Service connection will provide access for panel software downloads and uploads for archi...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P166",
+        "text": "Identification of the device /zone that is the source of the alarm at the FACU and the annunciator(s...",
+        "level": "5",
+        "selected": "1"
+      },
+      {
+        "id": "P167",
+        "text": "Operation of audible and visible notification appliances until silenced at FACU....",
+        "level": "5",
+        "selected": "1"
+      },
+      {
+        "id": "P171",
+        "text": "Shutting down supply and return fans [serving zone where alarm is initiated][building wide]....",
+        "level": "5",
+        "selected": "1"
+      },
+      {
+        "id": "P172",
+        "text": "Closing smoke dampers on system [serving zone where alarm is initiated][building wide]....",
+        "level": "5",
+        "selected": "1"
+      },
+      {
+        "id": "P175",
+        "text": "Initiation of elevator Phase I functions (recall, shunt trip, illumination of indicator in cab, etc....",
+        "level": "5",
+        "selected": "1"
+      },
+      {
+        "id": "P182",
+        "text": "Alarm Silencing: If the \"Alarm Silence\" button is pressed, all audible [and visible][none] alarm sig...",
+        "level": "4",
+        "selected": "1"
+      },
+      {
+        "id": "P190",
+        "text": "The \"System Reset\" button shall be used to return the system to its normal state. Display messages s...",
+        "level": "5",
+        "selected": "1"
+      },
+      {
+        "id": "P192",
+        "text": "A manual evacuation (drill) switch shall be provided to operate the notification appliances without ...",
+        "level": "4",
+        "selected": "1"
+      }
+    ],
+    "dependency_chains": {},
+    "inclusion_rules": {},
+    "selection_stats": {
+      "selected": 200,
+      "not_selected": 0,
+      "conditional": 49
+    }
+  },
+  "key_insights": {
+    "critical_workflow_steps": [],
+    "question_system_logic": {
+      "TrueAlarm Devices": {
+        "affects_panels": 17,
+        "question_count": 2,
+        "importance": "high"
+      },
+      "TrueAlert Addressable Notification Appliances": {
+        "affects_panels": 11,
+        "question_count": 2,
+        "importance": "high"
+      },
+      "TrueAlert Non-Addressable Notification Appliances": {
+        "affects_panels": 17,
+        "question_count": 2,
+        "importance": "high"
+      },
+      "Proposal Evaluation Criteria": {
+        "affects_panels": 18,
+        "question_count": 2,
+        "importance": "medium"
+      },
+      "Network Annunciators": {
+        "affects_panels": 6,
+        "question_count": 2,
+        "importance": "medium"
+      },
+      "TrueAlarm Non-Addressable Detectors": {
+        "affects_panels": 2,
+        "question_count": 1,
+        "importance": "high"
+      },
+      "TrueAlert Non-Addressable Notification Devices": {
+        "affects_panels": 2,
+        "question_count": 3,
+        "importance": "high"
+      },
+      "Voice Evacuation Communication System": {
+        "affects_panels": 1,
+        "question_count": 1,
+        "importance": "medium"
+      }
+    },
+    "selection_processing": {
+      "selection_type_distribution": {
+        "year_selection": 18,
+        "code_standard": 2,
+        "option_list": 2
+      },
+      "most_common_type": "year_selection",
+      "processing_complexity": "medium"
+    },
+    "document_generation_keys": [
+      "Default selected paragraphs: 200",
+      "Conditional paragraphs: 49",
+      "Not selected by default: 0",
+      "Selection logic is paragraph-level with conditional dependencies"
+    ]
+  }
+}
