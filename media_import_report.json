@@ -1,0 +1,95 @@
+{
+  "timestamp": "2025-08-20T17:56:35.043960",
+  "statistics": {
+    "images_processed": 24,
+    "images_imported": 24,
+    "images_failed": 0,
+    "templates_processed": 1,
+    "templates_imported": 1,
+    "templates_failed": 0,
+    "total_size_processed": 317314,
+    "errors": []
+  },
+  "panel_mapping": {
+    "4010ESHybridNetworkDiv16": {
+      "uuid": "0030c0d2-a834-40e6-97e1-8689b15619ec",
+      "name": "4010ESHybridNetworkDiv16"
+    },
+    "4007ESAddrSuppressionDiv16": {
+      "uuid": "0056d239-7ef9-4610-a2ab-64f8d5c8912a",
+      "name": "4007ESAddrSuppressionDiv16"
+    },
+    "4100ESSuppressionDiv16": {
+      "uuid": "101479b1-d0c1-43f8-b82a-c334b27767c3",
+      "name": "4100ESSuppressionDiv16"
+    },
+    "4100ESBasicDiv16": {
+      "uuid": "28bd1abc-6a55-4cb3-a48a-60bc7a3e2905",
+      "name": "4100ESBasicDiv16"
+    },
+    "4010ESAddrNetworkDiv16": {
+      "uuid": "35a853fb-0167-49d0-ba01-57e7af7df08d",
+      "name": "4010ESAddrNetworkDiv16"
+    },
+    "4010ESAddrSuppressionDiv16": {
+      "uuid": "37d4ec8d-b281-452b-9965-4c7d362e97f9",
+      "name": "4010ESAddrSuppressionDiv16"
+    },
+    "4010ESHybridDiv16": {
+      "uuid": "3bf12649-089e-44b1-8748-4f4a6b8884cc",
+      "name": "4010ESHybridDiv16"
+    },
+    "4100ESNetworkDiv16": {
+      "uuid": "4ab108fc-e201-4b6f-8e65-db34cacce1d8",
+      "name": "4100ESNetworkDiv16"
+    },
+    "4100ESVoiceDiv16": {
+      "uuid": "68697a40-f222-4543-8d18-670f2986729d",
+      "name": "4100ESVoiceDiv16"
+    },
+    "4010ESHybridSuppressionDiv16": {
+      "uuid": "6b1ec192-febd-4603-a4fc-766e84e7218a",
+      "name": "4010ESHybridSuppressionDiv16"
+    },
+    "4007ESAddrDiv16": {
+      "uuid": "721dd973-6fe3-40c0-b0f3-bc3f42a4518e",
+      "name": "4007ESAddrDiv16"
+    },
+    "4010ESAddrDiv16": {
+      "uuid": "81de7d6d-deb0-492f-bd1d-f0508922b04c",
+      "name": "4010ESAddrDiv16"
+    },
+    "4100ESNetworkVoiceDiv16": {
+      "uuid": "84ef2acb-515c-42a2-bb5c-f7a9695fbf00",
+      "name": "4100ESNetworkVoiceDiv16"
+    },
+    "4007ESHybridNetworkDiv16": {
+      "uuid": "955f3daf-b9f9-4ece-8bfe-ded35fc88f76",
+      "name": "4007ESHybridNetworkDiv16"
+    },
+    "4007ESHybridSuppressionDiv16": {
+      "uuid": "9a4ce5b4-ee51-4ac1-848b-818203e1b1d1",
+      "name": "4007ESHybridSuppressionDiv16"
+    },
+    "4007ESAddrNetworkDiv16": {
+      "uuid": "a1cbfb9b-ab32-40d3-9cad-ccd3b1c9258a",
+      "name": "4007ESAddrNetworkDiv16"
+    },
+    "4004R": {
+      "uuid": "b31106e6-0a42-4640-a638-42a6d34bba55",
+      "name": "4004R"
+    },
+    "4006": {
+      "uuid": "b699e956-5650-42f6-af99-f8a50685c68b",
+      "name": "4006"
+    },
+    "4007ESHybridDiv16": {
+      "uuid": "e56d168e-7ee3-4ec6-8dd7-64c13302835f",
+      "name": "4007ESHybridDiv16"
+    }
+  },
+  "storage_paths": {
+    "images": "/root/specgen/storage/images/panels",
+    "templates": "/root/specgen/storage/templates"
+  }
+}

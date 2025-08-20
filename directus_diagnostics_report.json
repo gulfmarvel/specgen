@@ -1,0 +1,566 @@
+{
+  "network": {
+    "health_check": true,
+    "server_info": true,
+    "response_time": "10.01ms",
+    "headers": {
+      "Content-Security-Policy": "script-src 'self' 'unsafe-eval';worker-src 'self' blob:;child-src 'self' blob:;img-src 'self' data: blob:;media-src 'self';connect-src 'self' https://*;default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';style-src 'self' https: 'unsafe-inline'",
+      "X-Powered-By": "Directus",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Credentials": "true",
+      "Access-Control-Expose-Headers": "Content-Range",
+      "Content-Type": "application/health+json; charset=utf-8",
+      "Cache-Control": "no-cache",
+      "Vary": "Origin, Cache-Control",
+      "Content-Length": "15",
+      "ETag": "W/\"f-VaSQ4oDUiZblZNAEkkN+sX+q3Sg\"",
+      "Date": "Wed, 20 Aug 2025 17:43:22 GMT",
+      "Connection": "keep-alive",
+      "Keep-Alive": "timeout=5"
+    },
+    "directus_version": null
+  },
+  "authentication": {
+    "login_successful": true,
+    "token_received": true,
+    "token_type": "Bearer",
+    "user_info": {
+      "id": "66df2145-75ad-4cb5-a1f8-d348dadfcc0c",
+      "email": "admin@example.com",
+      "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+      "status": "active"
+    },
+    "token_payload": {
+      "id": "66df2145-75ad-4cb5-a1f8-d348dadfcc0c",
+      "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+      "app_access": true,
+      "admin_access": true,
+      "iat": 1755711802,
+      "exp": 1755712702,
+      "iss": "directus"
+    }
+  },
+  "permissions": {
+    "roles": [
+      {
+        "id": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "name": "Administrator",
+        "admin": true
+      }
+    ],
+    "permissions": [
+      {
+        "id": 1,
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "collection": "directus_fields",
+        "action": "create",
+        "permissions": {},
+        "validation": {},
+        "presets": null,
+        "fields": [
+          "*"
+        ]
+      },
+      {
+        "id": 2,
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "collection": "directus_collections",
+        "action": "create",
+        "permissions": {},
+        "validation": {},
+        "presets": null,
+        "fields": [
+          "*"
+        ]
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {},
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_collections",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {},
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_fields",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {
+          "role": {
+            "_eq": "$CURRENT_ROLE"
+          }
+        },
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_permissions",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {},
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_relations",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {
+          "user": {
+            "_eq": "$CURRENT_USER"
+          }
+        },
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_activity",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {},
+        "validation": {
+          "comment": {
+            "_nnull": true
+          }
+        },
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_activity",
+        "action": "create"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {
+          "_or": [
+            {
+              "user": {
+                "_eq": "$CURRENT_USER"
+              }
+            },
+            {
+              "_and": [
+                {
+                  "user": {
+                    "_null": true
+                  }
+                },
+                {
+                  "role": {
+                    "_eq": "$CURRENT_ROLE"
+                  }
+                }
+              ]
+            },
+            {
+              "_and": [
+                {
+                  "user": {
+                    "_null": true
+                  }
+                },
+                {
+                  "role": {
+                    "_null": true
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_presets",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {},
+        "validation": {
+          "user": {
+            "_eq": "$CURRENT_USER"
+          }
+        },
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_presets",
+        "action": "create"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {
+          "user": {
+            "_eq": "$CURRENT_USER"
+          }
+        },
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_presets",
+        "action": "update"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {
+          "user": {
+            "_eq": "$CURRENT_USER"
+          }
+        },
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_presets",
+        "action": "delete"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {
+          "id": {
+            "_eq": "$CURRENT_ROLE"
+          }
+        },
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_roles",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {},
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_settings",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {},
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_translations",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {
+          "recipient": {
+            "_eq": "$CURRENT_USER"
+          }
+        },
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_notifications",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {
+          "recipient": {
+            "_eq": "$CURRENT_USER"
+          }
+        },
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "status"
+        ],
+        "system": true,
+        "collection": "directus_notifications",
+        "action": "update"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {
+          "user_created": {
+            "_eq": "$CURRENT_USER"
+          }
+        },
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "*"
+        ],
+        "system": true,
+        "collection": "directus_shares",
+        "action": "read"
+      },
+      {
+        "role": "4aae933c-817a-4b40-982a-ce294a9fee84",
+        "permissions": {
+          "id": {
+            "_eq": "$CURRENT_USER"
+          }
+        },
+        "validation": null,
+        "presets": null,
+        "fields": [
+          "id",
+          "first_name",
+          "last_name",
+          "last_page",
+          "email",
+          "password",
+          "location",
+          "title",
+          "description",
+          "tags",
+          "preferences_divider",
+          "avatar",
+          "language",
+          "appearance",
+          "theme_light",
+          "theme_dark",
+          "theme_light_overrides",
+          "theme_dark_overrides",
+          "tfa_secret",
+          "status",
+          "role",
+          "theme"
+        ],
+        "system": true,
+        "collection": "directus_users",
+        "action": "read"
+      }
+    ],
+    "admin_access": true,
+    "collection_permissions": {
+      "directus_fields": [
+        "create",
+        "read"
+      ],
+      "directus_collections": [
+        "create",
+        "read"
+      ],
+      "directus_permissions": [
+        "read"
+      ],
+      "directus_relations": [
+        "read"
+      ],
+      "directus_activity": [
+        "read",
+        "create"
+      ],
+      "directus_presets": [
+        "read",
+        "create",
+        "update",
+        "delete"
+      ],
+      "directus_roles": [
+        "read"
+      ],
+      "directus_settings": [
+        "read"
+      ],
+      "directus_translations": [
+        "read"
+      ],
+      "directus_notifications": [
+        "read",
+        "update"
+      ],
+      "directus_shares": [
+        "read"
+      ],
+      "directus_users": [
+        "read"
+      ]
+    }
+  },
+  "api_endpoints": {
+    "/collections": {
+      "method": "POST",
+      "status": 200,
+      "description": "Create collection (dry run)",
+      "success": true
+    },
+    "/fields": {
+      "method": "GET",
+      "status": 200,
+      "description": "List all fields",
+      "success": true
+    },
+    "/permissions": {
+      "method": "GET",
+      "status": 200,
+      "description": "List permissions",
+      "success": true
+    },
+    "/relations": {
+      "method": "GET",
+      "status": 200,
+      "description": "List relations",
+      "success": true
+    },
+    "/fields/test_collection": {
+      "method": "POST",
+      "status": 403,
+      "description": "Create field (will fail)",
+      "success": false,
+      "error_details": {
+        "errors": [
+          {
+            "message": "You don't have permission to access this.",
+            "extensions": {
+              "code": "FORBIDDEN"
+            }
+          }
+        ]
+      }
+    },
+    "/activity": {
+      "method": "GET",
+      "status": 200,
+      "description": "List activity",
+      "success": true
+    },
+    "/revisions": {
+      "method": "GET",
+      "status": 200,
+      "description": "List revisions",
+      "success": true
+    }
+  },
+  "database": {
+    "postgres_running": true,
+    "tables_exist": true,
+    "directus_tables": [
+      "directus_activity",
+      "directus_roles",
+      "directus_fields",
+      "directus_files",
+      "directus_collections",
+      "directus_folders",
+      "directus_permissions",
+      "directus_presets",
+      "directus_users",
+      "directus_sessions",
+      "directus_relations",
+      "directus_revisions",
+      "directus_webhooks",
+      "directus_migrations",
+      "directus_panels",
+      "directus_notifications",
+      "directus_shares",
+      "directus_dashboards",
+      "directus_flows",
+      "directus_settings",
+      "directus_operations",
+      "directus_translations",
+      "directus_extensions",
+      "directus_versions"
+    ]
+  },
+  "docker": {
+    "containers": {
+      "specgen-postgres": {
+        "running": true,
+        "status": "running",
+        "started_at": "2025-08-20T15:59:25.753131224Z",
+        "health": "healthy"
+      },
+      "specgen-directus": {
+        "running": true,
+        "status": "running",
+        "started_at": "2025-08-20T15:59:36.52493093Z",
+        "health": "unhealthy"
+      }
+    },
+    "network": "specgen-network exists",
+    "volumes": []
+  },
+  "configuration": {
+    "env_vars": {
+      "DB_CLIENT": "pg",
+      "KEY": "***REDACTED***",
+      "SECRET": "***REDACTED***",
+      "DB_DATABASE": "specgen",
+      "DB_HOST": "postgres",
+      "DB_PASSWORD": "***REDACTED***",
+      "DB_PORT": "5432",
+      "DB_USER": "postgres",
+      "DB_FILENAME": "/directus/database/database.sqlite"
+    },
+    "extensions": [],
+    "storage": {}
+  },
+  "token_session": {
+    "token_valid": true,
+    "refresh_available": false,
+    "session_info": {}
+  },
+  "cors_security": {
+    "cors_enabled": true,
+    "security_headers": {
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Methods": "GET,POST,PATCH,DELETE",
+      "Access-Control-Allow-Headers": "Content-Type,Authorization",
+      "Access-Control-Allow-Credentials": "true"
+    },
+    "allowed_origins": []
+  },
+  "rate_limiting": {
+    "rate_limited": false,
+    "requests_made": 10,
+    "rate_limit_headers": {}
+  }
+}

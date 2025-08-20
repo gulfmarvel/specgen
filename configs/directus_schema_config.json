@@ -1,0 +1,688 @@
+{
+  "collections": {
+    "panels": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primary_key": true
+        },
+        "panel_id": {
+          "type": "string",
+          "unique": true,
+          "indexed": true
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "indexed": true
+        },
+        "filename": {
+          "type": "string",
+          "indexed": true
+        },
+        "description": {
+          "type": "text",
+          "full_text_search": true
+        },
+        "picture": {
+          "type": "string"
+        },
+        "capacity": {
+          "type": "string",
+          "indexed": true
+        },
+        "when_to_choose": {
+          "type": "text",
+          "full_text_search": true
+        },
+        "datasheet_url": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string",
+          "indexed": true
+        },
+        "created_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "updated_at": {
+          "type": "timestamp",
+          "indexed": true
+        }
+      },
+      "indexes": [
+        {
+          "fields": [
+            "panel_id"
+          ],
+          "unique": true
+        },
+        {
+          "fields": [
+            "name"
+          ]
+        },
+        {
+          "fields": [
+            "version",
+            "created_at"
+          ]
+        },
+        {
+          "fields": [
+            "description"
+          ],
+          "type": "gin"
+        }
+      ]
+    },
+    "paragraphs": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primary_key": true
+        },
+        "paragraph_id": {
+          "type": "string",
+          "required": true,
+          "indexed": true
+        },
+        "panel_id": {
+          "type": "uuid",
+          "relation": "panels",
+          "indexed": true
+        },
+        "level": {
+          "type": "integer",
+          "default": 1,
+          "indexed": true
+        },
+        "style_name": {
+          "type": "string",
+          "indexed": true
+        },
+        "content": {
+          "type": "text",
+          "full_text_search": true
+        },
+        "selected_by_default": {
+          "type": "boolean",
+          "default": false,
+          "indexed": true
+        },
+        "order": {
+          "type": "integer",
+          "indexed": true
+        },
+        "created_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "updated_at": {
+          "type": "timestamp",
+          "indexed": true
+        }
+      },
+      "indexes": [
+        {
+          "fields": [
+            "panel_id",
+            "paragraph_id"
+          ],
+          "unique": true
+        },
+        {
+          "fields": [
+            "panel_id",
+            "level",
+            "order"
+          ]
+        },
+        {
+          "fields": [
+            "style_name"
+          ]
+        },
+        {
+          "fields": [
+            "selected_by_default"
+          ]
+        },
+        {
+          "fields": [
+            "content"
+          ],
+          "type": "gin"
+        },
+        {
+          "fields": [
+            "level",
+            "order"
+          ]
+        }
+      ],
+      "partitioning": {
+        "type": "range",
+        "key": "panel_id",
+        "comment": "Partition by panel for better performance"
+      }
+    },
+    "projects": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primary_key": true
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "indexed": true
+        },
+        "project_number": {
+          "type": "string",
+          "indexed": true
+        },
+        "project_date": {
+          "type": "date",
+          "indexed": true
+        },
+        "engineer": {
+          "type": "string",
+          "indexed": true
+        },
+        "contact": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string",
+          "indexed": true
+        },
+        "address1": {
+          "type": "string"
+        },
+        "address2": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string",
+          "indexed": true
+        },
+        "state": {
+          "type": "string",
+          "indexed": true
+        },
+        "zip": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string",
+          "indexed": true
+        },
+        "spec_title": {
+          "type": "string"
+        },
+        "header": {
+          "type": "text"
+        },
+        "footer": {
+          "type": "text"
+        },
+        "selected_panel": {
+          "type": "uuid",
+          "relation": "panels",
+          "indexed": true
+        },
+        "user": {
+          "type": "uuid",
+          "relation": "directus_users",
+          "indexed": true
+        },
+        "status": {
+          "type": "string",
+          "default": "draft",
+          "indexed": true
+        },
+        "created_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "updated_at": {
+          "type": "timestamp",
+          "indexed": true
+        }
+      },
+      "indexes": [
+        {
+          "fields": [
+            "user",
+            "created_at"
+          ]
+        },
+        {
+          "fields": [
+            "selected_panel"
+          ]
+        },
+        {
+          "fields": [
+            "status",
+            "updated_at"
+          ]
+        },
+        {
+          "fields": [
+            "project_date",
+            "engineer"
+          ]
+        },
+        {
+          "fields": [
+            "city",
+            "state",
+            "country"
+          ]
+        }
+      ]
+    },
+    "questions": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primary_key": true
+        },
+        "question_id": {
+          "type": "string",
+          "required": true,
+          "indexed": true
+        },
+        "panel_id": {
+          "type": "uuid",
+          "relation": "panels",
+          "indexed": true
+        },
+        "question_name": {
+          "type": "string",
+          "indexed": true
+        },
+        "description": {
+          "type": "text",
+          "full_text_search": true
+        },
+        "picture": {
+          "type": "string"
+        },
+        "when_to_choose": {
+          "type": "text",
+          "full_text_search": true
+        },
+        "datasheet_url": {
+          "type": "string"
+        },
+        "related_paragraphs": {
+          "type": "text"
+        },
+        "selected_by_default": {
+          "type": "boolean",
+          "default": false,
+          "indexed": true
+        },
+        "created_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "updated_at": {
+          "type": "timestamp",
+          "indexed": true
+        }
+      },
+      "indexes": [
+        {
+          "fields": [
+            "panel_id",
+            "question_id"
+          ],
+          "unique": true
+        },
+        {
+          "fields": [
+            "selected_by_default"
+          ]
+        },
+        {
+          "fields": [
+            "description"
+          ],
+          "type": "gin"
+        }
+      ]
+    },
+    "project_selections": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primary_key": true
+        },
+        "project_id": {
+          "type": "uuid",
+          "relation": "projects",
+          "indexed": true
+        },
+        "question_id": {
+          "type": "uuid",
+          "relation": "questions",
+          "indexed": true
+        },
+        "selected": {
+          "type": "boolean",
+          "default": false,
+          "indexed": true
+        },
+        "created_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "updated_at": {
+          "type": "timestamp",
+          "indexed": true
+        }
+      },
+      "indexes": [
+        {
+          "fields": [
+            "project_id",
+            "question_id"
+          ],
+          "unique": true
+        },
+        {
+          "fields": [
+            "project_id",
+            "selected"
+          ]
+        },
+        {
+          "fields": [
+            "question_id",
+            "selected"
+          ]
+        }
+      ]
+    },
+    "project_paragraphs": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primary_key": true
+        },
+        "project_id": {
+          "type": "uuid",
+          "relation": "projects",
+          "indexed": true
+        },
+        "paragraph_id": {
+          "type": "uuid",
+          "relation": "paragraphs",
+          "indexed": true
+        },
+        "selected": {
+          "type": "boolean",
+          "default": false,
+          "indexed": true
+        },
+        "custom_content": {
+          "type": "text"
+        },
+        "created_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "updated_at": {
+          "type": "timestamp",
+          "indexed": true
+        }
+      },
+      "indexes": [
+        {
+          "fields": [
+            "project_id",
+            "paragraph_id"
+          ],
+          "unique": true
+        },
+        {
+          "fields": [
+            "project_id",
+            "selected"
+          ]
+        },
+        {
+          "fields": [
+            "paragraph_id",
+            "selected"
+          ]
+        }
+      ]
+    },
+    "templates": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primary_key": true
+        },
+        "name": {
+          "type": "string",
+          "required": true,
+          "indexed": true
+        },
+        "version": {
+          "type": "string",
+          "indexed": true
+        },
+        "file_path": {
+          "type": "string"
+        },
+        "template_data": {
+          "type": "json"
+        },
+        "is_active": {
+          "type": "boolean",
+          "default": true,
+          "indexed": true
+        },
+        "created_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "updated_at": {
+          "type": "timestamp",
+          "indexed": true
+        }
+      },
+      "indexes": [
+        {
+          "fields": [
+            "name",
+            "version"
+          ],
+          "unique": true
+        },
+        {
+          "fields": [
+            "is_active",
+            "updated_at"
+          ]
+        }
+      ]
+    },
+    "media_assets": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primary_key": true
+        },
+        "filename": {
+          "type": "string",
+          "required": true,
+          "indexed": true
+        },
+        "original_name": {
+          "type": "string"
+        },
+        "file_type": {
+          "type": "string",
+          "indexed": true
+        },
+        "file_size": {
+          "type": "integer",
+          "indexed": true
+        },
+        "mime_type": {
+          "type": "string",
+          "indexed": true
+        },
+        "storage_path": {
+          "type": "string"
+        },
+        "panel_id": {
+          "type": "uuid",
+          "relation": "panels",
+          "indexed": true
+        },
+        "asset_type": {
+          "type": "string",
+          "indexed": true
+        },
+        "metadata": {
+          "type": "json"
+        },
+        "created_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "updated_at": {
+          "type": "timestamp",
+          "indexed": true
+        }
+      },
+      "indexes": [
+        {
+          "fields": [
+            "panel_id",
+            "asset_type"
+          ]
+        },
+        {
+          "fields": [
+            "file_type",
+            "mime_type"
+          ]
+        },
+        {
+          "fields": [
+            "filename"
+          ],
+          "unique": true
+        }
+      ]
+    },
+    "user_sessions": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primary_key": true
+        },
+        "user_id": {
+          "type": "uuid",
+          "relation": "directus_users",
+          "indexed": true
+        },
+        "project_id": {
+          "type": "uuid",
+          "relation": "projects",
+          "indexed": true
+        },
+        "current_step": {
+          "type": "integer",
+          "default": 1,
+          "indexed": true
+        },
+        "session_data": {
+          "type": "json"
+        },
+        "expires_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "created_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "updated_at": {
+          "type": "timestamp",
+          "indexed": true
+        }
+      },
+      "indexes": [
+        {
+          "fields": [
+            "user_id",
+            "project_id"
+          ],
+          "unique": true
+        },
+        {
+          "fields": [
+            "expires_at"
+          ]
+        }
+      ]
+    },
+    "system_updates": {
+      "fields": {
+        "id": {
+          "type": "uuid",
+          "primary_key": true
+        },
+        "update_type": {
+          "type": "string",
+          "indexed": true
+        },
+        "version": {
+          "type": "string",
+          "indexed": true
+        },
+        "description": {
+          "type": "text"
+        },
+        "update_data": {
+          "type": "json"
+        },
+        "applied_at": {
+          "type": "timestamp",
+          "indexed": true
+        },
+        "created_at": {
+          "type": "timestamp",
+          "indexed": true
+        }
+      },
+      "indexes": [
+        {
+          "fields": [
+            "update_type",
+            "version"
+          ]
+        },
+        {
+          "fields": [
+            "applied_at"
+          ]
+        }
+      ]
+    }
+  }
+}

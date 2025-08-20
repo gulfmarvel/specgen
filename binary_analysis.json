@@ -1,0 +1,127 @@
+{
+  "main_executable": {
+    "technology_stack": [
+      "Visual Basic 6.0 (MSVBVM60.DLL)",
+      "Microsoft XML Parser (MSXML2)",
+      "Microsoft Office Word Integration",
+      "Windows Common Controls"
+    ],
+    "ui_components": [
+      "MSComDlg.CommonDialog - File dialogs",
+      "MSComctlLib.StatusBar - Status bar",
+      "SHDocVwCtl.WebBrowser - Embedded web browser",
+      "MSHierarchicalFlexGridLib.MSHFlexGrid - Data grid",
+      "MSComctlLib.TreeView - Navigation tree",
+      "MSComctlLib.Toolbar - Toolbar"
+    ],
+    "file_operations": [
+      "XML template processing (UTF-16)",
+      "Word document generation (.doc)",
+      "Specification template files (.sg3Doc)",
+      "Word template files (.dot)",
+      "RTF text processing"
+    ],
+    "word_integration": [
+      "Direct Word automation (MSWORD.OLB)",
+      "RTF generation for formatting",
+      "Template-based document creation",
+      "Dynamic content insertion",
+      "Progress tracking during generation"
+    ],
+    "web_functionality": [
+      "Embedded web browser for help/previews",
+      "Online update checking",
+      "Datasheet URL linking",
+      "Registration system integration"
+    ],
+    "hidden_features": [
+      "Progress bar for long operations",
+      "XML to Word conversion engine (clXML2Word)",
+      "Header/Footer customization (cmdUpdateHeaderFooter)",
+      "Multi-screen wizard navigation",
+      "Format template system (SpecGenMasterFormats)",
+      "Dynamic tree text updates (fnUpdateTreeText)",
+      "Document properties dialog (mnuDocumentProperties)",
+      "FlexGrid row coloring (UpdateFGRowColor)"
+    ],
+    "dependencies": [
+      "MSVBVM60.DLL - Visual Basic 6.0 Runtime",
+      "MSXML3.DLL - XML Processing",
+      "MSCOMCTL.OCX - Common Controls",
+      "MSHFLXGD.OCX - FlexGrid Control",
+      "COMDLG32.OCX - Common Dialogs",
+      "IEFRAME.DLL - Web Browser Control",
+      "RICHED32.DLL - Rich Text Control",
+      "RICHTX32.OCX - Rich TextBox Control"
+    ]
+  },
+  "update_system": {
+    "purpose": "Online update checker and downloader",
+    "technology": "Visual Basic 6.0",
+    "functionality": [
+      "Check for software updates",
+      "Download updated specification templates",
+      "Version management system",
+      "Template versioning (DIV16/DIV28)"
+    ]
+  },
+  "hidden_algorithms": {
+    "document_generation": [
+      "XML DOM parsing with MSXML2",
+      "Hierarchical paragraph selection",
+      "Dynamic Word document assembly",
+      "RTF-based text formatting",
+      "Style template application"
+    ],
+    "ui_algorithms": [
+      "TreeView population from XML",
+      "FlexGrid dynamic formatting",
+      "Wizard step progression",
+      "Real-time form validation"
+    ],
+    "data_processing": [
+      "UTF-16 XML parsing",
+      "Question-to-paragraph mapping",
+      "Selection state management",
+      "Project data serialization"
+    ]
+  },
+  "template_system": {
+    "template_engine": [
+      "Microsoft Word .DOT template files",
+      "Dynamic style application",
+      "Bookmark-based content insertion",
+      "Header/footer customization",
+      "Multi-level paragraph formatting"
+    ],
+    "features_discovered": [
+      "Master format templates (.dot files)",
+      "RTF preprocessing for complex formatting",
+      "Embedded style sheets",
+      "Dynamic table generation",
+      "Image and diagram insertion"
+    ]
+  },
+  "missing_features_identified": [
+    "Advanced Word automation (not just RTF)",
+    "Embedded web browser for help system",
+    "Real-time document preview",
+    "Multi-level undo/redo system",
+    "Template versioning and updates",
+    "Progress tracking for long operations",
+    "Rich text editing capabilities",
+    "Dynamic image insertion",
+    "Advanced formatting controls"
+  ],
+  "integration_insights": [
+    "Need embedded WYSIWYG editor for real-time preview",
+    "Implement multi-step wizard with progress tracking",
+    "Add rich text editing for custom paragraphs",
+    "Include image management system",
+    "Build template versioning system",
+    "Add progress bars for document generation",
+    "Implement undo/redo for editing",
+    "Add real-time validation",
+    "Include export to multiple formats (PDF, RTF, HTML)"
+  ]
+}

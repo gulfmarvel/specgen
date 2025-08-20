@@ -1,0 +1,22 @@
+{
+  "postgresql_conf": {
+    "shared_buffers": "2GB",
+    "effective_cache_size": "6GB",
+    "work_mem": "256MB",
+    "maintenance_work_mem": "1GB",
+    "max_connections": 200,
+    "max_prepared_transactions": 100,
+    "wal_buffers": "64MB",
+    "checkpoint_completion_target": 0.9,
+    "checkpoint_timeout": "15min",
+    "max_wal_size": "4GB",
+    "min_wal_size": "1GB",
+    "random_page_cost": 1.1,
+    "effective_io_concurrency": 200,
+    "default_statistics_target": 1000,
+    "log_statement": "all",
+    "log_duration": "on",
+    "log_min_duration_statement": "1000ms",
+    "default_text_search_config": "pg_catalog.english"
+  }
+}

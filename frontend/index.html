@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpecGen - Fire Alarm Specification Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 SpecGen</h1>
+            <p>Fire Alarm System Specification Generator</p>
+        </header>
+
+        <div class="status-panel">
+            <h2>System Status</h2>
+            <div class="status-grid">
+                <div class="status-item" id="postgres-status">
+                    <span class="status-label">Database</span>
+                    <span class="status-indicator">⏳</span>
+                </div>
+                <div class="status-item" id="directus-status">
+                    <span class="status-label">CMS</span>
+                    <span class="status-indicator">⏳</span>
+                </div>
+                <div class="status-item" id="docgen-status">
+                    <span class="status-label">Doc Generator</span>
+                    <span class="status-indicator">⏳</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="actions">
+            <a href="http://localhost:8055" target="_blank" class="button primary">
+                Open Directus CMS
+            </a>
+            <button onclick="generateTestDocument()" class="button secondary">
+                Generate Test Document
+            </button>
+            <button onclick="checkStatus()" class="button secondary">
+                Refresh Status
+            </button>
+        </div>
+
+        <div class="info-panel">
+            <h3>Quick Start</h3>
+            <ol>
+                <li>Access <a href="http://localhost:8055" target="_blank">Directus CMS</a> (admin@example.com / password123)</li>
+                <li>Set up your fire alarm panel data</li>
+                <li>Create specifications and generate documents</li>
+            </ol>
+            
+            <h3>System Info</h3>
+            <ul>
+                <li><strong>Directus CMS:</strong> http://localhost:8055</li>
+                <li><strong>Document Service:</strong> http://localhost:5000</li>
+                <li><strong>Frontend:</strong> http://localhost:3000</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>SpecGen v2.0 - Modern Fire Alarm Specification System</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

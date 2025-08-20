@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-08-20T18:16:34.844784",
+  "issue": "Paragraph import stalled at 5,600 records",
+  "diagnostics": {
+    "processes": {
+      "import_processes": 2,
+      "total_python_processes": 3,
+      "system_load": "18:16:31 up 10 days, 18:09,  5 users,  load average: 0.09, 0.18, 0.19",
+      "import_process_details": [
+        "root      665930  0.0  0.0   7872  3584 ?        Ss   18:16   0:00 /bin/bash -c -l source /root/.claude/shell-snapshots/snapshot-bash-1755707158744-y1oolt.sh && eval 'python3 /root/specgen/paragraph_import_diagnostics.py' \\< /dev/null && pwd -P >| /tmp/claude-3c47-cwd",
+        "root      665959 17.4  0.2  48192 32836 ?        S    18:16   0:00 python3 /root/specgen/paragraph_import_diagnostics.py"
+      ]
+    },
+    "api": {
+      "health_status": 200,
+      "paragraph_endpoint_working": true,
+      "average_response_time": 0.0071846961975097655,
+      "rate_limited": false
+    }
+  },
+  "summary": {
+    "current_paragraph_count": 0,
+    "estimated_completion": 0,
+    "running_processes": 2,
+    "api_healthy": true
+  }
+}

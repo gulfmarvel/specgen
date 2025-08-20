@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpecGen V3 - Configuration Wizard</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .step-indicator {
+            transition: all 0.3s ease;
+        }
+        .step-active {
+            background: #4F46E5;
+            color: white;
+        }
+        .step-completed {
+            background: #10B981;
+            color: white;
+        }
+        .step-inactive {
+            background: #E5E7EB;
+            color: #6B7280;
+        }
+        .fade-in {
+            animation: fadeIn 0.3s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .option-card {
+            transition: all 0.2s ease;
+        }
+        .option-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+        .option-selected {
+            border-color: #4F46E5;
+            background-color: #EEF2FF;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <i class="fas fa-fire text-2xl"></i>
+                    <div>
+                        <h1 class="text-xl font-bold">SpecGen V3 Configuration Wizard</h1>
+                        <p class="text-sm opacity-90">Configure your fire alarm system specification</p>
+                    </div>
+                </div>
+                <button id="backToMain" class="bg-white bg-opacity-20 px-3 py-2 rounded hover:bg-opacity-30 transition">
+                    <i class="fas fa-arrow-left mr-2"></i>Back to Main
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-4 py-8">
+        <!-- Progress Steps -->
+        <div class="mb-8">
+            <div class="flex items-center justify-center space-x-4">
+                <div id="step1" class="step-indicator step-active w-12 h-12 rounded-full flex items-center justify-center font-semibold">
+                    <span class="step-number">1</span>
+                    <i class="fas fa-check step-check hidden"></i>
+                </div>
+                <div class="w-16 h-1 bg-gray-300" id="progress1"></div>
+                
+                <div id="step2" class="step-indicator step-inactive w-12 h-12 rounded-full flex items-center justify-center font-semibold">
+                    <span class="step-number">2</span>
+                    <i class="fas fa-check step-check hidden"></i>
+                </div>
+                <div class="w-16 h-1 bg-gray-300" id="progress2"></div>
+                
+                <div id="step3" class="step-indicator step-inactive w-12 h-12 rounded-full flex items-center justify-center font-semibold">
+                    <span class="step-number">3</span>
+                    <i class="fas fa-check step-check hidden"></i>
+                </div>
+                <div class="w-16 h-1 bg-gray-300" id="progress3"></div>
+                
+                <div id="step4" class="step-indicator step-inactive w-12 h-12 rounded-full flex items-center justify-center font-semibold">
+                    <span class="step-number">4</span>
+                    <i class="fas fa-check step-check hidden"></i>
+                </div>
+                <div class="w-16 h-1 bg-gray-300" id="progress4"></div>
+                
+                <div id="step5" class="step-indicator step-inactive w-12 h-12 rounded-full flex items-center justify-center font-semibold">
+                    <span class="step-number">5</span>
+                    <i class="fas fa-check step-check hidden"></i>
+                </div>
+            </div>
+            
+            <div class="flex justify-between mt-4 text-sm text-gray-600">
+                <span>Panel Selection</span>
+                <span>Panel Features</span>
+                <span>Detection Devices</span>
+                <span>Notification</span>
+                <span>Interfaces</span>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="bg-white card-shadow rounded-lg overflow-hidden">
+            
+            <!-- Step 1: Panel Selection -->
+            <div id="stepContent1" class="p-8 fade-in">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Select Fire Alarm Panel</h2>
+                    <p class="text-gray-600">Choose the fire alarm control panel for your project</p>
+                </div>
+                
+                <div id="panelGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Panels will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Step 2: Panel Features -->
+            <div id="stepContent2" class="p-8 fade-in hidden">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Configure Panel Features</h2>
+                    <p class="text-gray-600">Select the features and options for your panel</p>
+                </div>
+
+                <div class="space-y-8">
+                    <!-- Communication Features -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-phone text-indigo-600 mr-3"></i>
+                            Communication Features
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="features" value="firefighter_phone" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Fire Fighter Phone</div>
+                                    <div class="text-sm text-gray-500">Two-way communication system</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="features" value="city_tie" class="mr-3">
+                                <div>
+                                    <div class="font-medium">City Tie</div>
+                                    <div class="text-sm text-gray-500">Municipal fire department connection</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Audio Features -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-volume-up text-indigo-600 mr-3"></i>
+                            Audio System
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="radio" name="audio_type" value="analog" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Analog Audio</div>
+                                    <div class="text-sm text-gray-500">Traditional analog system</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="radio" name="audio_type" value="digital" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Digital Audio</div>
+                                    <div class="text-sm text-gray-500">Advanced digital processing</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="radio" name="audio_type" value="none" class="mr-3">
+                                <div>
+                                    <div class="font-medium">No Audio</div>
+                                    <div class="text-sm text-gray-500">Basic panel only</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Amplifiers -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-broadcast-tower text-indigo-600 mr-3"></i>
+                            Amplification
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="amplifiers" value="100w" class="mr-3">
+                                <div>
+                                    <div class="font-medium">100W Amplifier</div>
+                                    <div class="text-sm text-gray-500">High power output</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="amplifiers" value="flex_50" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Flex-50 Amplifier</div>
+                                    <div class="text-sm text-gray-500">Flexible 50W system</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="amplifiers" value="flex_35" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Flex-35 Amplifier</div>
+                                    <div class="text-sm text-gray-500">Compact 35W system</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Supervision -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-shield-alt text-indigo-600 mr-3"></i>
+                            Circuit Supervision
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="radio" name="supervision" value="constant" class="mr-3" checked>
+                                <div>
+                                    <div class="font-medium">Constant Supervision</div>
+                                    <div class="text-sm text-gray-500">Continuous monitoring of all circuits</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="radio" name="supervision" value="basic" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Basic Supervision</div>
+                                    <div class="text-sm text-gray-500">Standard monitoring level</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3: Detection Devices -->
+            <div id="stepContent3" class="p-8 fade-in hidden">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Select Detection Devices</h2>
+                    <p class="text-gray-600">Configure all types of detection devices and modules</p>
+                </div>
+
+                <div class="space-y-8">
+                    <!-- Addressable Detection Devices -->
+                    <div class="bg-blue-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-microchip text-blue-600 mr-3"></i>
+                            Addressable Detection Devices
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_detection" value="smoke_detectors" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Smoke Detectors</div>
+                                    <div class="text-xs text-gray-500">Analog-addressable photoelectric</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_detection" value="heat_detectors" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Heat Detectors</div>
+                                    <div class="text-xs text-gray-500">Temperature monitoring sensors</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_detection" value="combination_detectors" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Combination Detectors</div>
+                                    <div class="text-xs text-gray-500">Multi-sensor smoke/heat combo</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_detection" value="co_sensors" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable CO Sensors</div>
+                                    <div class="text-xs text-gray-500">Carbon monoxide detection</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_detection" value="duct_detectors" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Duct Detectors</div>
+                                    <div class="text-xs text-gray-500">HVAC duct-mounted sensors</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_detection" value="manual_pull_stations" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Manual Pull Stations</div>
+                                    <div class="text-xs text-gray-500">Single and double-action stations</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_detection" value="manual_stations" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Manual Stations</div>
+                                    <div class="text-xs text-gray-500">Red LEXAN pull-lever type</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_detection" value="detector_bases" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Detector Bases</div>
+                                    <div class="text-xs text-gray-500">Twist-lock bases with addressing</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_detection" value="sounder_bases" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Sounder Bases</div>
+                                    <div class="text-xs text-gray-500">Bases with integrated sounders</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Addressable Interface and Control Modules -->
+                    <div class="bg-green-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-plug text-green-600 mr-3"></i>
+                            Addressable Interface & Control Modules
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_modules" value="monitor_modules" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Monitor Modules</div>
+                                    <div class="text-xs text-gray-500">Contact monitoring modules</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_modules" value="control_modules" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Control Modules</div>
+                                    <div class="text-xs text-gray-500">Relay control modules</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_modules" value="interface_modules" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Interface Modules</div>
+                                    <div class="text-xs text-gray-500">Circuit interface modules</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_modules" value="monitor_control_modules" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Monitor/Control Modules</div>
+                                    <div class="text-xs text-gray-500">Combined monitoring and control</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_modules" value="isolators" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Isolators</div>
+                                    <div class="text-xs text-gray-500">SLC short circuit isolation</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_modules" value="isolators_led" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Isolators with LED</div>
+                                    <div class="text-xs text-gray-500">Isolators with fault indication</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Addressable Notification Appliances -->
+                    <div class="bg-yellow-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-bullhorn text-yellow-600 mr-3"></i>
+                            Addressable Notification Appliances
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_notification" value="horns" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Horns</div>
+                                    <div class="text-xs text-gray-500">Multiple tone patterns</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_notification" value="mini_horns" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Mini-Horns</div>
+                                    <div class="text-xs text-gray-500">Compact horn appliances</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_notification" value="multi_tone_horns" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Multi-Tone Horns</div>
+                                    <div class="text-xs text-gray-500">Multiple tone selection</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_notification" value="strobes" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Strobes</div>
+                                    <div class="text-xs text-gray-500">LED and xenon strobe devices</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_notification" value="horn_strobe_combinations" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Horn/Strobe Combinations</div>
+                                    <div class="text-xs text-gray-500">Audible/visible appliances</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_notification" value="led_audible_visible" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable LED Audible/Visible</div>
+                                    <div class="text-xs text-gray-500">LED-based combination devices</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_notification" value="multi_tone_audible_visible" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Multi-Tone Audible/Visible</div>
+                                    <div class="text-xs text-gray-500">Multi-tone combination A/V devices</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_notification" value="speakers" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Speakers</div>
+                                    <div class="text-xs text-gray-500">Audio notification speakers</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_notification" value="chimes" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Chimes</div>
+                                    <div class="text-xs text-gray-500">Multi-tone chime devices</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Addressable System Extensions -->
+                    <div class="bg-purple-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-expand-arrows-alt text-purple-600 mr-3"></i>
+                            Addressable System Extensions & Specialties
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_extensions" value="suppression_release_peripherals" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Suppression Release Peripherals</div>
+                                    <div class="text-xs text-gray-500">Suppression system release modules</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_extensions" value="repeaters" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Repeaters</div>
+                                    <div class="text-xs text-gray-500">Stand-alone notification repeaters</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_extensions" value="nac_extenders" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable NAC Extenders</div>
+                                    <div class="text-xs text-gray-500">IDNET and SLC NAC extenders</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_extensions" value="vesda_interface" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">VESDA Addressable Interface</div>
+                                    <div class="text-xs text-gray-500">Air sampling detection interfaces</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="addressable_extensions" value="annunciator_units" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Addressable Annunciator Units</div>
+                                    <div class="text-xs text-gray-500">LED-indicating annunciators</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Conventional Devices -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-sitemap text-gray-600 mr-3"></i>
+                            Conventional Detection Devices
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="conventional_detection" value="smoke_detectors" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Conventional Smoke Detectors</div>
+                                    <div class="text-xs text-gray-500">Zone-based detection system</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="conventional_detection" value="heat_detectors_fixed" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Fixed Temperature Heat Detectors</div>
+                                    <div class="text-xs text-gray-500">Activates at preset temperature</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="conventional_detection" value="heat_detectors_rate" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Rate of Rise Heat Detectors</div>
+                                    <div class="text-xs text-gray-500">Detects rapid temperature increase</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="conventional_detection" value="heat_detectors_combo" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Combination Heat Detectors</div>
+                                    <div class="text-xs text-gray-500">Both fixed and rate of rise</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="conventional_detection" value="manual_pull_stations" class="mr-2" checked>
+                                <div>
+                                    <div class="font-medium text-sm">Manual Pull Stations</div>
+                                    <div class="text-xs text-gray-500">Manual fire alarm activation</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-3 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="conventional_detection" value="protective_shields" class="mr-2">
+                                <div>
+                                    <div class="font-medium text-sm">Protective Shields</div>
+                                    <div class="text-xs text-gray-500">Prevent accidental activation</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 4: Notification Appliances -->
+            <div id="stepContent4" class="p-8 fade-in hidden">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Configure Notification Appliances</h2>
+                    <p class="text-gray-600">Set up horns, strobes, and speaker systems</p>
+                </div>
+
+                <div class="space-y-8">
+                    <!-- NAC Configuration -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-bell text-yellow-600 mr-3"></i>
+                            Notification Appliance Circuits (NAC)
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="nac_type" value="addressable" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Addressable NAC</div>
+                                    <div class="text-sm text-gray-500">Individual device control and monitoring</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="nac_type" value="conventional" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Conventional NAC</div>
+                                    <div class="text-sm text-gray-500">Zone-based notification circuits</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Notification Types -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-bullhorn text-red-600 mr-3"></i>
+                            Notification Devices
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="notification_devices" value="horns" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Horns</div>
+                                    <div class="text-sm text-gray-500">Audible notification</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="notification_devices" value="strobes" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Strobes</div>
+                                    <div class="text-sm text-gray-500">Visual notification</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="notification_devices" value="horn_strobe" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Horn/Strobe Combo</div>
+                                    <div class="text-sm text-gray-500">Combined audio/visual</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Speaker Systems -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-microphone text-purple-600 mr-3"></i>
+                            Voice Communication
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="voice_systems" value="speakers" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Speaker System</div>
+                                    <div class="text-sm text-gray-500">Voice evacuation messages</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="voice_systems" value="mass_notification" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Mass Notification</div>
+                                    <div class="text-sm text-gray-500">Emergency broadcast capability</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 5: Interfaces & Peripherals -->
+            <div id="stepContent5" class="p-8 fade-in hidden">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Select Interfaces & Peripherals</h2>
+                    <p class="text-gray-600">Configure annunciators, graphic displays, and building interfaces</p>
+                </div>
+
+                <div class="space-y-8">
+                    <!-- Annunciators -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-tv text-blue-600 mr-3"></i>
+                            Annunciator Panels
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="annunciators" value="lcd" class="mr-3">
+                                <div>
+                                    <div class="font-medium">LCD Annunciator</div>
+                                    <div class="text-sm text-gray-500">Text-based display panel</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="annunciators" value="led" class="mr-3">
+                                <div>
+                                    <div class="font-medium">LED Annunciator</div>
+                                    <div class="text-sm text-gray-500">Zone indicator lights</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="annunciators" value="graphic" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Graphic Annunciator</div>
+                                    <div class="text-sm text-gray-500">Floor plan display</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Command Centers -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-desktop text-green-600 mr-3"></i>
+                            Command & Control
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="command_centers" value="gcc" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Graphic Command Center</div>
+                                    <div class="text-sm text-gray-500">Central monitoring workstation</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="command_centers" value="mimic" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Mimic Panels</div>
+                                    <div class="text-sm text-gray-500">Building layout displays</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Building Interfaces -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-building text-indigo-600 mr-3"></i>
+                            Building Management
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="building_interfaces" value="bms" class="mr-3">
+                                <div>
+                                    <div class="font-medium">BMS Interface</div>
+                                    <div class="text-sm text-gray-500">Building management system integration</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="building_interfaces" value="elevator" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Elevator Control</div>
+                                    <div class="text-sm text-gray-500">Emergency elevator recall</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="building_interfaces" value="hvac" class="mr-3">
+                                <div>
+                                    <div class="font-medium">HVAC Interface</div>
+                                    <div class="text-sm text-gray-500">Smoke control systems</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Security Integration -->
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                            <i class="fas fa-shield-alt text-red-600 mr-3"></i>
+                            Security Integration
+                        </h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="security_interfaces" value="access_control" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Access Control</div>
+                                    <div class="text-sm text-gray-500">Door release integration</div>
+                                </div>
+                            </label>
+                            
+                            <label class="option-card flex items-center p-4 border rounded-lg cursor-pointer">
+                                <input type="checkbox" name="security_interfaces" value="mass_notification" class="mr-3">
+                                <div>
+                                    <div class="font-medium">Mass Notification</div>
+                                    <div class="text-sm text-gray-500">Emergency communication system</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="px-8 py-6 border-t border-gray-200 bg-gray-50">
+                <div class="flex justify-between">
+                    <button id="prevBtn" class="bg-gray-300 text-gray-700 px-6 py-2 rounded hover:bg-gray-400 transition disabled:opacity-50" disabled>
+                        <i class="fas fa-arrow-left mr-2"></i>Previous
+                    </button>
+                    
+                    <div class="text-sm text-gray-600 flex items-center">
+                        <span id="stepInfo">Step 1 of 5 - Panel Selection</span>
+                    </div>
+                    
+                    <button id="nextBtn" class="bg-indigo-600 text-white px-6 py-2 rounded hover:bg-indigo-700 transition">
+                        Next<i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                    
+                    <button id="generateBtn" class="hidden bg-green-600 text-white px-6 py-2 rounded hover:bg-green-700 transition">
+                        <i class="fas fa-magic mr-2"></i>Generate Document
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="wizard.js"></script>
+</body>
+</html>

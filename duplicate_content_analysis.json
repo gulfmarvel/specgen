@@ -1,0 +1,287 @@
+{
+  "total_paragraphs": 8000,
+  "duplicate_id_groups": 4000,
+  "id_conflicts": 0,
+  "content_duplicates": 20,
+  "mixed_cases": 0,
+  "id_conflict_examples": [],
+  "content_duplicate_examples": [
+    {
+      "paragraph_id": "P0001_4010ESHybridDiv16",
+      "instances": [
+        {
+          "panel": "4010ESHybridDiv16",
+          "content_hash": "6dcdd8b7f0c53edbf41351e333b26296",
+          "content_preview": "4010ESHybridDiv16 201612 SECTION 16721 - FIRE ALARM SYSTEMS 16721 Q3 Q4 Q8 Q9 Q7 Include SLC Expansi"
+        },
+        {
+          "panel": "4010ESHybridDiv16",
+          "content_hash": "6dcdd8b7f0c53edbf41351e333b26296",
+          "content_preview": "4010ESHybridDiv16 201612 SECTION 16721 - FIRE ALARM SYSTEMS 16721 Q3 Q4 Q8 Q9 Q7 Include SLC Expansi"
+        }
+      ]
+    },
+    {
+      "paragraph_id": "P0001_4010ESHybridNetworkDiv16",
+      "instances": [
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "content_hash": "44a9e0e44b7ad99f4c0c185bcdd45421",
+          "content_preview": "4010ESHybridNetworkDiv16 201612 SECTION 16721 - FIRE ALARM SYSTEMS 16721 Q1 Q2 Q3 Q4 Q8 Q9 Q7 Includ"
+        },
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "content_hash": "44a9e0e44b7ad99f4c0c185bcdd45421",
+          "content_preview": "4010ESHybridNetworkDiv16 201612 SECTION 16721 - FIRE ALARM SYSTEMS 16721 Q1 Q2 Q3 Q4 Q8 Q9 Q7 Includ"
+        }
+      ]
+    },
+    {
+      "paragraph_id": "P0001_4010ESHybridSuppressionDiv16",
+      "instances": [
+        {
+          "panel": "4010ESHybridSuppressionDiv16",
+          "content_hash": "8299b7597a5b26513064526fa48de254",
+          "content_preview": "4010ESHybridSuppressionDiv16 201612 SECTION 16721 - FIRE ALARM SYSTEMS 16721 Q3 Q4 Q8 Q9 Q7 Include "
+        },
+        {
+          "panel": "4010ESHybridSuppressionDiv16",
+          "content_hash": "8299b7597a5b26513064526fa48de254",
+          "content_preview": "4010ESHybridSuppressionDiv16 201612 SECTION 16721 - FIRE ALARM SYSTEMS 16721 Q3 Q4 Q8 Q9 Q7 Include "
+        }
+      ]
+    },
+    {
+      "paragraph_id": "P0002_4010ESHybridDiv16",
+      "instances": [
+        {
+          "panel": "4010ESHybridDiv16",
+          "content_hash": "b7469134176fbbb40b254d9d803b7183",
+          "content_preview": "*  Family of \"smart\" extenders - an excellent low cost option for expanding notification for non-add"
+        },
+        {
+          "panel": "4010ESHybridDiv16",
+          "content_hash": "b7469134176fbbb40b254d9d803b7183",
+          "content_preview": "*  Family of \"smart\" extenders - an excellent low cost option for expanding notification for non-add"
+        }
+      ]
+    },
+    {
+      "paragraph_id": "P0002_4010ESHybridNetworkDiv16",
+      "instances": [
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "content_hash": "b7469134176fbbb40b254d9d803b7183",
+          "content_preview": "*  Family of \"smart\" extenders - an excellent low cost option for expanding notification for non-add"
+        },
+        {
+          "panel": "4010ESHybridNetworkDiv16",
+          "content_hash": "b7469134176fbbb40b254d9d803b7183",
+          "content_preview": "*  Family of \"smart\" extenders - an excellent low cost option for expanding notification for non-add"
+        }
+      ]
+    }
+  ],
+  "detailed_analysis": [
+    {
+      "paragraph_id": "P0001_4010ESHybridDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridDiv16"
+      ],
+      "content_preview": "4010ESHybridDiv16 201612 SECTION 16721 - FIRE ALARM SYSTEMS 16721 Q3 Q4 Q8 Q9 Q7 Include SLC Expansi"
+    },
+    {
+      "paragraph_id": "P0001_4010ESHybridNetworkDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridNetworkDiv16"
+      ],
+      "content_preview": "4010ESHybridNetworkDiv16 201612 SECTION 16721 - FIRE ALARM SYSTEMS 16721 Q1 Q2 Q3 Q4 Q8 Q9 Q7 Includ"
+    },
+    {
+      "paragraph_id": "P0001_4010ESHybridSuppressionDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridSuppressionDiv16"
+      ],
+      "content_preview": "4010ESHybridSuppressionDiv16 201612 SECTION 16721 - FIRE ALARM SYSTEMS 16721 Q3 Q4 Q8 Q9 Q7 Include "
+    },
+    {
+      "paragraph_id": "P0002_4010ESHybridDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridDiv16"
+      ],
+      "content_preview": "*  Family of \"smart\" extenders - an excellent low cost option for expanding notification for non-add"
+    },
+    {
+      "paragraph_id": "P0002_4010ESHybridNetworkDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridNetworkDiv16"
+      ],
+      "content_preview": "*  Family of \"smart\" extenders - an excellent low cost option for expanding notification for non-add"
+    },
+    {
+      "paragraph_id": "P0002_4010ESHybridSuppressionDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridSuppressionDiv16"
+      ],
+      "content_preview": "*  Family of \"smart\" extenders - an excellent low cost option for expanding notification for non-add"
+    },
+    {
+      "paragraph_id": "P0003_4010ESHybridDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridDiv16"
+      ],
+      "content_preview": "jpg *  When additional notification appliance circuits need to be added to the system originating at"
+    },
+    {
+      "paragraph_id": "P0003_4010ESHybridNetworkDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridNetworkDiv16"
+      ],
+      "content_preview": "jpg *  When additional notification appliance circuits need to be added to the system originating at"
+    },
+    {
+      "paragraph_id": "P0003_4010ESHybridSuppressionDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridSuppressionDiv16"
+      ],
+      "content_preview": "jpg *  When additional notification appliance circuits need to be added to the system originating at"
+    },
+    {
+      "paragraph_id": "P0004_4010ESHybridDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridDiv16"
+      ],
+      "content_preview": "pdf P883 Include TrueAlert Non-Addressable Notification Appliances"
+    },
+    {
+      "paragraph_id": "P0004_4010ESHybridNetworkDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridNetworkDiv16"
+      ],
+      "content_preview": "pdf P883 Include TrueAlert Non-Addressable Notification Appliances"
+    },
+    {
+      "paragraph_id": "P0004_4010ESHybridSuppressionDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridSuppressionDiv16"
+      ],
+      "content_preview": "pdf P883 Include TrueAlert Non-Addressable Notification Appliances"
+    },
+    {
+      "paragraph_id": "P0005_4010ESHybridDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridDiv16"
+      ],
+      "content_preview": "*  Installs quickly and easily, features lower current draw\n*  SmartSync feature allows individual c"
+    },
+    {
+      "paragraph_id": "P0005_4010ESHybridNetworkDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridNetworkDiv16"
+      ],
+      "content_preview": "*  Installs quickly and easily, features lower current draw\n*  SmartSync feature allows individual c"
+    },
+    {
+      "paragraph_id": "P0005_4010ESHybridSuppressionDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridSuppressionDiv16"
+      ],
+      "content_preview": "*  Installs quickly and easily, features lower current draw\n*  SmartSync feature allows individual c"
+    },
+    {
+      "paragraph_id": "P0006_4010ESHybridDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridDiv16"
+      ],
+      "content_preview": "jpg *  For any fire system with basic audible/visible evacuation needs\n*  ADA compliant notification"
+    },
+    {
+      "paragraph_id": "P0006_4010ESHybridNetworkDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridNetworkDiv16"
+      ],
+      "content_preview": "jpg *  For any fire system with basic audible/visible evacuation needs\n*  ADA compliant notification"
+    },
+    {
+      "paragraph_id": "P0006_4010ESHybridSuppressionDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridSuppressionDiv16"
+      ],
+      "content_preview": "jpg *  For any fire system with basic audible/visible evacuation needs\n*  ADA compliant notification"
+    },
+    {
+      "paragraph_id": "P0007_4010ESHybridDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridDiv16"
+      ],
+      "content_preview": "pdf P867 Include TrueAlarm Addressable Analog Smoke and Heat Sensors"
+    },
+    {
+      "paragraph_id": "P0007_4010ESHybridNetworkDiv16",
+      "occurrence_count": 2,
+      "analysis_type": "CONTENT_DUPLICATE",
+      "unique_content_count": 1,
+      "panels": [
+        "4010ESHybridNetworkDiv16"
+      ],
+      "content_preview": "pdf P867 Include TrueAlarm Addressable Analog Smoke and Heat Sensors"
+    }
+  ]
+}

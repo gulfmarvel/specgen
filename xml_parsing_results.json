@@ -1,0 +1,20 @@
+{
+  "/root/specificationGen/4100ES Specs.sg3Doc": {
+    "status": "success",
+    "root_tag": "Document",
+    "children_count": 4,
+    "errors": []
+  },
+  "/root/specificationGen/Locales/USA NFPA English DIV16/SpecGen.xml": {
+    "status": "success",
+    "root_tag": "SpecGen",
+    "children_count": 2,
+    "errors": []
+  },
+  "/root/specificationGen/Locales/USA NFPA English DIV16/Navigation.xml": {
+    "status": "success",
+    "root_tag": "Navigator",
+    "children_count": 8,
+    "errors": []
+  }
+}

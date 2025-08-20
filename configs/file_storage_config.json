@@ -1,0 +1,64 @@
+{
+  "storage_paths": {
+    "base": "/root/specgen/storage",
+    "images": "/root/specgen/storage/images",
+    "documents": "/root/specgen/storage/documents",
+    "templates": "/root/specgen/storage/templates",
+    "uploads": "/root/specgen/storage/uploads",
+    "cache": "/root/specgen/storage/cache",
+    "temp": "/root/specgen/storage/temp"
+  },
+  "allowed_extensions": {
+    "images": [
+      ".webp",
+      ".jpeg",
+      ".jpg",
+      ".tiff",
+      ".gif",
+      ".bmp",
+      ".png"
+    ],
+    "documents": [
+      ".rtf",
+      ".pdf",
+      ".docx",
+      ".doc",
+      ".txt"
+    ],
+    "templates": [
+      ".dot",
+      ".dotx",
+      ".docx"
+    ],
+    "archives": [
+      ".tar",
+      ".rar",
+      ".zip",
+      ".gz"
+    ],
+    "data": [
+      ".json",
+      ".csv",
+      ".xml",
+      ".xlsx"
+    ]
+  },
+  "max_file_sizes": {
+    "images": 52428800,
+    "documents": 104857600,
+    "templates": 52428800,
+    "archives": 524288000,
+    "data": 10485760
+  },
+  "cleanup_settings": {
+    "temp_file_retention_hours": 24,
+    "cache_retention_days": 7,
+    "backup_retention_days": 30
+  },
+  "security_settings": {
+    "validate_mime_types": true,
+    "check_file_signatures": true,
+    "prevent_path_traversal": true,
+    "max_filename_length": 255
+  }
+}

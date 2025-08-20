@@ -1,0 +1,45 @@
+{
+  "default_page_sizes": {
+    "panels": 20,
+    "paragraphs": 50,
+    "projects": 25,
+    "questions": 30,
+    "media_assets": 24,
+    "templates": 20,
+    "user_sessions": 50,
+    "system_updates": 25
+  },
+  "max_page_sizes": {
+    "panels": 100,
+    "paragraphs": 500,
+    "projects": 100,
+    "questions": 200,
+    "media_assets": 100,
+    "templates": 50,
+    "user_sessions": 200,
+    "system_updates": 100
+  },
+  "search_configurations": {
+    "full_text_search_collections": [
+      "paragraphs",
+      "questions",
+      "panels"
+    ],
+    "search_fields": {
+      "paragraphs": [
+        "content",
+        "style_name"
+      ],
+      "questions": [
+        "description",
+        "question_name",
+        "when_to_choose"
+      ],
+      "panels": [
+        "description",
+        "name",
+        "when_to_choose"
+      ]
+    }
+  }
+}
