@@ -140,14 +140,14 @@ class SpecGenHTTPRequestHandler(SimpleHTTPRequestHandler):
     def call_document_service(self, config):
         """Call the integrated document generation service"""
         try:
-            # Import the proper document generation service
+            # Import the advanced document generation service
             sys.path.append('/root/specgen')
-            from proper_docgen import ProperDocumentGenerator
+            from advanced_docgen import AdvancedDocumentGenerator
             
-            logger.info("🔄 Starting proper document generation...")
+            logger.info("🔄 Starting advanced document generation...")
             
             # Create generator instance
-            generator = ProperDocumentGenerator()
+            generator = AdvancedDocumentGenerator()
             
             # Convert config format if needed
             document_config = self.convert_config_format(config)
